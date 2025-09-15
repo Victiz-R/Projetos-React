@@ -1,0 +1,76 @@
+.formReserva{
+    background-color: rgb(240, 240, 240);
+    height: 580px;
+    width: 480px;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 5%;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.3rem;
+    box-shadow: 5px 4px 8px black;
+}
+.formReserva input{
+    border-radius: 10px;
+    height: 35px;
+    color: rgb(56, 56, 56);
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+.formReserva select{
+    width: 70%;
+    height: 30px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    box-sizing: border-box;
+    font-size: .90rem;
+    text-align: center;
+}
+.formReserva select:hover{
+   box-shadow: 1px 1px 3px black;
+}
+.table-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+.table {
+  width: 40px;
+  height: 40px;
+  margin: 5px auto;
+  display: inline-block;
+  cursor: pointer;
+  background-color: green; /* disponível */
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+.table:hover{
+    box-shadow: 3px 2px 3px rgb(26, 26, 26);
+}
+.table.selected{
+    background-color: orange;
+}
+.table.occupied{
+    background-color: red;
+    cursor: not-allowed;
+}
+#confirmation{
+    color: green;
+    text-shadow:1px 1px 2px black;
+    font-weight: bold;
+}
+#dis{
+    color: green;
+    font-size: .90rem;
+    margin-left: 5px;
+}
+#sel{
+    color: rgb(226, 166, 2);
+    font-size: .90rem;
+    margin-left: 5px;
+}
+#ocu{
+    color: red;
+    font-size: .90rem;
+    margin-left: 5px;
+}

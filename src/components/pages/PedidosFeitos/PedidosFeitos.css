@@ -1,0 +1,39 @@
+#tableUsers{
+    margin: 50px auto;
+    background-color: aliceblue;
+    width: 70%;
+    border-radius: 30px 0px;
+    padding: 10px;
+}
+#tableUsers h2{
+    margin: 0 40vh;
+    text-align: center;
+    margin-bottom: 10px;
+}
+th{
+    background-color: rgb(245, 223, 196);
+    width: 260px;
+    height: 40px;
+    padding-left: 5px;
+}
+td{
+    background-color: rgb(245, 223, 196);
+    width: 260px;
+    height: 40px;
+    padding-left: 20px;
+    border-radius: 30px 0px;
+}
+#tableReserva{
+    margin-top: 30px;
+}
+.actions{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+.actions button{
+    width: 80px;
+    height: 30px;
+    margin: 5px 0;
+    display: inline-block;
+}
